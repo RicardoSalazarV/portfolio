@@ -1,0 +1,389 @@
+---
+---
+<section id="home" class="hero">
+  <div class="hero-inner">
+
+    <div class="text">
+      <div class="badge">
+        <span class="pulse"></span>
+        Disponible para proyectos
+      </div>
+
+      <h1>
+        Ricardo<br />
+        <span class="grad">Salazar</span>
+      </h1>
+
+      <p class="subtitle">
+        Full Stack Developer <span class="amp">&amp;</span> Data Scientist
+      </p>
+
+      <p class="bio">
+        Construyo plataformas de producción con microservicios, machine learning
+        e inteligencia artificial. Especializado en Python, FastAPI y
+        arquitecturas escalables basadas en Docker.
+      </p>
+
+      <blockquote>
+        "Data is the new oil, and I'm here to refine it."
+      </blockquote>
+
+      <div class="actions">
+        <a href="#projects" class="btn-primary">Ver Proyectos</a>
+        <a href="#contact" class="btn-ghost">Contacto</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/RicardoSalazarV" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+        <a href="https://linkedin.com/in/ricardo-salazar" target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+        <a href="mailto:ricardo.sv99@gmail.com">Email</a>
+      </div>
+    </div>
+
+    <div class="visual">
+      <div class="card">
+        <div class="card-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="file">developer.py</span>
+        </div>
+        <pre><code><span class="kw">class</span> <span class="cls">Developer</span>:
+  name    = <span class="str">"Ricardo Salazar"</span>
+  role    = <span class="str">"Full Stack + ML"</span>
+  stack   = [
+    <span class="str">"Python"</span>, <span class="str">"FastAPI"</span>,
+    <span class="str">"Docker"</span>, <span class="str">"ML / AI"</span>
+  ]
+  passion = <span class="str">"Data Science"</span>
+  open_to_work = <span class="bool">True</span>
+
+  <span class="kw">def</span> <span class="fn">build</span>(self, idea):
+    <span class="kw">return</span> <span class="str">"production-ready"</span></code></pre>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-num">8+</span>
+          <span class="stat-lbl">Microservicios</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">10+</span>
+          <span class="stat-lbl">Proyectos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">5+</span>
+          <span class="stat-lbl">Años exp.</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+</section>
+
+<style>
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 6rem 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Badge */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(52, 211, 153, 0.08);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    color: var(--green);
+    padding: 0.35rem 0.9rem;
+    border-radius: 100px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    margin-bottom: 1.75rem;
+  }
+
+  .pulse {
+    width: 7px;
+    height: 7px;
+    background: var(--green);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.85); }
+  }
+
+  /* Heading */
+  h1 {
+    font-size: clamp(3.2rem, 7vw, 5.5rem);
+    font-weight: 900;
+    line-height: 1.0;
+    color: var(--text);
+    margin-bottom: 1rem;
+    letter-spacing: -0.03em;
+  }
+
+  .grad {
+    background: linear-gradient(135deg, var(--purple) 0%, var(--cyan) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .subtitle {
+    font-size: 1.15rem;
+    color: var(--muted);
+    font-weight: 500;
+    margin-bottom: 1.25rem;
+    letter-spacing: -0.01em;
+  }
+
+  .amp { color: var(--purple); }
+
+  .bio {
+    color: #cbd5e1;
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 1.5rem;
+  }
+
+  blockquote {
+    font-style: italic;
+    color: var(--muted);
+    font-size: 0.9rem;
+    border-left: 3px solid var(--purple);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+  }
+
+  /* Buttons */
+  .actions {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+    color: #fff;
+    padding: 0.75rem 1.75rem;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 24px rgba(139, 92, 246, 0.35);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(139, 92, 246, 0.5);
+  }
+
+  .btn-ghost {
+    border: 1px solid rgba(139, 92, 246, 0.45);
+    color: var(--purple);
+    padding: 0.75rem 1.75rem;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: background 0.2s, transform 0.2s;
+  }
+
+  .btn-ghost:hover {
+    background: rgba(139, 92, 246, 0.1);
+    transform: translateY(-2px);
+  }
+
+  /* Socials */
+  .socials {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .socials a {
+    color: var(--subtle);
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: color 0.2s;
+    position: relative;
+  }
+
+  .socials a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--purple);
+    transition: width 0.25s;
+  }
+
+  .socials a:hover { color: var(--purple); }
+  .socials a:hover::after { width: 100%; }
+
+  /* Code card */
+  .visual {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .card {
+    background: rgba(13, 13, 30, 0.85);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    border-radius: 16px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    box-shadow:
+      0 30px 60px rgba(0, 0, 0, 0.5),
+      0 0 0 1px rgba(139, 92, 246, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    animation: float 5s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.7rem 1rem;
+    background: rgba(255, 255, 255, 0.025);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .dot.red { background: #ef4444; }
+  .dot.yellow { background: #f59e0b; }
+  .dot.green { background: #22c55e; }
+
+  .file {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--subtle);
+    margin-left: 0.5rem;
+  }
+
+  pre {
+    padding: 1.5rem;
+    overflow: hidden;
+  }
+
+  code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    line-height: 1.85;
+    display: block;
+  }
+
+  .kw  { color: #c084fc; }
+  .cls { color: #fbbf24; }
+  .fn  { color: #60a5fa; }
+  .str { color: var(--green); }
+  .bool { color: var(--orange); }
+
+  /* Stats row */
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+  }
+
+  .stat {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    transition: border-color 0.2s;
+  }
+
+  .stat:hover { border-color: rgba(139, 92, 246, 0.4); }
+
+  .stat-num {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--purple), var(--cyan));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .stat-lbl {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--muted);
+    font-weight: 500;
+    margin-top: 0.2rem;
+  }
+
+  /* Blobs */
+  .blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .b1 {
+    width: 550px; height: 550px;
+    background: rgba(139, 92, 246, 0.1);
+    top: -200px; right: -150px;
+  }
+
+  .b2 {
+    width: 380px; height: 380px;
+    background: rgba(34, 211, 238, 0.07);
+    bottom: -80px; left: -100px;
+  }
+
+  @media (max-width: 900px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+
+    .badge { margin: 0 auto 1.75rem; }
+    .bio { margin: 0 auto 1.5rem; }
+    .actions { justify-content: center; }
+    .socials { justify-content: center; }
+    blockquote { text-align: left; display: inline-block; }
+
+    .visual { display: none; }
+  }
+</style>

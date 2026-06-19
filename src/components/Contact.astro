@@ -1,0 +1,189 @@
+---
+const links = [
+  {
+    label: 'Email',
+    value: 'ricardo.sv99@gmail.com',
+    href: 'mailto:ricardo.sv99@gmail.com',
+    icon: '✉️',
+  },
+  {
+    label: 'LinkedIn',
+    value: 'linkedin.com/in/ricardo-salazar',
+    href: 'https://linkedin.com/in/ricardo-salazar',
+    icon: '💼',
+  },
+  {
+    label: 'GitHub',
+    value: 'github.com/RicardoSalazarV',
+    href: 'https://github.com/RicardoSalazarV',
+    icon: '🐙',
+  },
+  {
+    label: 'Teléfono',
+    value: '+52 246 377 5523',
+    href: 'tel:+522463775523',
+    icon: '📱',
+  },
+];
+---
+
+<section id="contact">
+  <div class="inner">
+    <div class="header">
+      <span class="section-label">// contacto</span>
+      <h2 class="section-title">¿Tienes un <span>proyecto</span>?</h2>
+      <p class="sub">
+        Disponible para proyectos freelance, consultoría técnica o colaboraciones.
+        Respondiendo en menos de 24 h.
+      </p>
+    </div>
+
+    <div class="grid">
+      {links.map((l) => (
+        <a class="card" href={l.href} target={l.href.startsWith('http') ? '_blank' : undefined} rel={l.href.startsWith('http') ? 'noopener noreferrer' : undefined}>
+          <span class="icon">{l.icon}</span>
+          <div>
+            <span class="lbl">{l.label}</span>
+            <span class="val">{l.value}</span>
+          </div>
+          <span class="arrow">→</span>
+        </a>
+      ))}
+    </div>
+
+    <p class="cta-note">
+      ¿Prefieres escribirme directo?{' '}
+      <a href="mailto:ricardo.sv99@gmail.com" class="inline-link">
+        ricardo.sv99@gmail.com
+      </a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>Construido con <a href="https://astro.build" target="_blank" rel="noopener">Astro</a> · Ricardo Salazar Vázquez © {new Date().getFullYear()}</p>
+</footer>
+
+<style>
+  section {
+    padding: 6rem 2rem 4rem;
+    position: relative;
+    z-index: 1;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+  }
+
+  .inner {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .header {
+    margin-bottom: 3rem;
+  }
+
+  .sub {
+    color: var(--muted);
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.75;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    text-align: left;
+    transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+    cursor: pointer;
+  }
+
+  .card:hover {
+    border-color: rgba(139, 92, 246, 0.5);
+    transform: translateY(-3px);
+    box-shadow: 0 16px 40px rgba(139, 92, 246, 0.1);
+  }
+
+  .icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+  }
+
+  .card > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .lbl {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--subtle);
+  }
+
+  .val {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text);
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .arrow {
+    color: var(--purple);
+    font-size: 1.1rem;
+    transition: transform 0.2s;
+  }
+
+  .card:hover .arrow {
+    transform: translateX(3px);
+  }
+
+  .cta-note {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .inline-link {
+    color: var(--purple);
+    font-weight: 600;
+    transition: opacity 0.2s;
+  }
+
+  .inline-link:hover { opacity: 0.75; }
+
+  @media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+
+  footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    color: var(--subtle);
+    font-size: 0.8rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  footer a {
+    color: var(--purple);
+    font-weight: 600;
+  }
+</style>

@@ -1,0 +1,221 @@
+---
+const projects = [
+  {
+    name: 'Constanza',
+    emoji: '🌾',
+    description:
+      'Plataforma ERP agroindustrial de producción con 8+ microservicios Docker, predicción de cosechas con IA y chat NLP integrado. Arquitectura orientada a eventos con autenticación RBAC.',
+    tags: ['Python', 'FastAPI', 'Docker', 'MongoDB', 'ML', 'NLP', 'JWT'],
+    badge: 'Producción',
+    badgeColor: 'green',
+    link: null,
+  },
+  {
+    name: 'proyecto_cerebro',
+    emoji: '🧠',
+    description:
+      'Motor de IA/RAG para procesamiento inteligente de documentos. Integra LLMs (Replicate) y ElevenLabs para generar respuestas con síntesis de voz contextualizada.',
+    tags: ['Python', 'LLM', 'RAG', 'FastAPI', 'Vector DB', 'ElevenLabs'],
+    badge: 'IA',
+    badgeColor: 'purple',
+    link: null,
+  },
+  {
+    name: 'FRIDAY PROJECT',
+    emoji: '⚡',
+    description:
+      'Sistema de automatización inteligente con n8n que conecta APIs, CRMs y servicios de IA para ejecutar flujos de trabajo complejos sin intervención humana.',
+    tags: ['n8n', 'Python', 'AI', 'Automation', 'APIs', 'WireGuard'],
+    badge: 'Automatización',
+    badgeColor: 'cyan',
+    link: null,
+  },
+  {
+    name: 'Metal Purity Analysis',
+    emoji: '⚗️',
+    description:
+      'Modelo ML para optimización de recuperación de oro en procesos industriales. Predice pureza del metal según variables del proceso con alta precisión.',
+    tags: ['Python', 'scikit-learn', 'Pandas', 'Streamlit', 'XGBoost'],
+    badge: 'Live',
+    badgeColor: 'green',
+    link: 'https://gold-recovery.onrender.com',
+  },
+  {
+    name: 'Taxi Insights',
+    emoji: '🚕',
+    description:
+      'Dashboard interactivo de análisis de demanda de taxis con visualizaciones en tiempo real. Identifica patrones de demanda por zona y hora para optimizar la distribución de flota.',
+    tags: ['Python', 'Pandas', 'Plotly', 'Streamlit', 'Tableau'],
+    badge: 'Dashboard',
+    badgeColor: 'orange',
+    link: null,
+  },
+  {
+    name: 'Rusty Bargain',
+    emoji: '🚗',
+    description:
+      'Sistema de optimización de precios para autos usados. Compara múltiples modelos (XGBoost, LightGBM, Ridge) y selecciona el de menor RMSE balanceando velocidad y precisión.',
+    tags: ['Python', 'XGBoost', 'LightGBM', 'scikit-learn', 'Pandas'],
+    badge: 'ML',
+    badgeColor: 'purple',
+    link: null,
+  },
+];
+---
+
+<section id="projects">
+  <div class="inner">
+    <div class="header">
+      <span class="section-label">// proyectos</span>
+      <h2 class="section-title">Lo que <span>construyo</span></h2>
+      <p class="sub">Soluciones reales que han llegado a producción o generan valor demostrable.</p>
+    </div>
+
+    <div class="grid">
+      {projects.map((p) => (
+        <article class="card">
+          <div class="card-top">
+            <span class="emoji">{p.emoji}</span>
+            <span class={`badge badge-${p.badgeColor}`}>{p.badge}</span>
+          </div>
+          <h3 class="name">{p.name}</h3>
+          <p class="desc">{p.description}</p>
+          <div class="tags">
+            {p.tags.map((t) => <span class="tag">{t}</span>)}
+          </div>
+          {p.link && (
+            <a class="link" href={p.link} target="_blank" rel="noopener noreferrer">
+              Ver demo →
+            </a>
+          )}
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  section {
+    padding: 6rem 2rem;
+    position: relative;
+    z-index: 1;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+  }
+
+  .inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+  }
+
+  .sub {
+    color: var(--muted);
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+    cursor: default;
+  }
+
+  .card:hover {
+    border-color: rgba(139, 92, 246, 0.45);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(139, 92, 246, 0.12);
+  }
+
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .emoji {
+    font-size: 2rem;
+    line-height: 1;
+  }
+
+  .badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.65rem;
+    border-radius: 100px;
+  }
+
+  .badge-green  { background: rgba(52,211,153,0.12); color: var(--green); border: 1px solid rgba(52,211,153,0.25); }
+  .badge-purple { background: rgba(139,92,246,0.12); color: var(--purple); border: 1px solid rgba(139,92,246,0.25); }
+  .badge-cyan   { background: rgba(34,211,238,0.1);  color: var(--cyan);   border: 1px solid rgba(34,211,238,0.25); }
+  .badge-orange { background: rgba(251,146,60,0.12); color: var(--orange); border: 1px solid rgba(251,146,60,0.25); }
+
+  .name {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--text);
+    letter-spacing: -0.02em;
+  }
+
+  .desc {
+    font-size: 0.875rem;
+    color: var(--muted);
+    line-height: 1.7;
+    flex: 1;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    color: var(--subtle);
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+  }
+
+  .link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--cyan);
+    transition: opacity 0.2s;
+  }
+
+  .link:hover { opacity: 0.75; }
+
+  @media (max-width: 1024px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
